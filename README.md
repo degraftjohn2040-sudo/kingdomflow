@@ -6,7 +6,7 @@ Multi-tenant church and ministry management for Ghana and beyond — member reco
 (including offline and QR), events, departments, giving and expenses, visitor follow-up, reporting,
 staff roles and audit history, all scoped to an organization and its branches.
 
-Built with Next.js 15 (App Router), React 19, TypeScript strict, Tailwind CSS and Supabase
+Built with Next.js 16 (App Router), React 19, TypeScript strict, Tailwind CSS and Supabase
 (Postgres + Auth + Row Level Security).
 
 ---

@@ -25,7 +25,7 @@ anybody's records. **No table was dropped and no existing row was deleted.**
 
 ## 2. Architecture in use
 
-- **Application** — Next.js 15.5 App Router, React 19, TypeScript strict, Tailwind 3.4,
+- **Application** — Next.js 16.5 App Router, React 19, TypeScript strict, Tailwind 3.4,
   Zod validation, server actions, `@supabase/ssr` cookie sessions. No client-side data fetching
   for anything authoritative.
 - **Data** — Supabase Postgres with Row Level Security as the security boundary,
