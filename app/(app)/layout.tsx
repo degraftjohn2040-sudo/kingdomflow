@@ -17,6 +17,7 @@ const NAV: Array<NavItem & { permission: string }> = [
   { href: "/branches", label: "Branches", icon: "branches", permission: "branch.view" },
   { href: "/visitors", label: "Visitors", icon: "visitors", permission: "visitor.view" },
   { href: "/followups", label: "Follow-ups", icon: "followups", permission: "followup.view" },
+  { href: "/tasks", label: "Tasks", icon: "tasks", permission: "task.view" },
   { href: "/reports", label: "Reports", icon: "reports", permission: "report.view" },
   { href: "/team", label: "Team", icon: "team", permission: "staff.view" },
   { href: "/audit", label: "Audit log", icon: "audit", permission: "org.audit_logs" },

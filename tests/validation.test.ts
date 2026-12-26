@@ -5,6 +5,7 @@ import {
   inviteSchema,
   memberSchema,
   onboardingSchema,
+  taskSchema,
   zodFieldErrors,
 } from "@/lib/validation";
 
@@ -73,5 +74,18 @@ describe("contributionSchema", () => {
     expect(contributionSchema.safeParse(payload).success).toBe(false);
     expect(contributionSchema.safeParse({ ...payload, amount: "-5" }).success).toBe(false);
     expect(contributionSchema.safeParse({ ...payload, amount: "50.5" }).success).toBe(true);
+  });
+});
+
+describe("taskSchema", () => {
+  it("trims task titles and accepts an optional due date", () => {
+    const result = taskSchema.safeParse({ title: "  Prepare welcome packs  ", due_date: "2026-12-31" });
+    expect(result.success).toBe(true);
+    if (result.success) expect(result.data.title).toBe("Prepare welcome packs");
+  });
+
+  it("rejects invalid dates and priorities", () => {
+    expect(taskSchema.safeParse({ title: "Call volunteers", due_date: "31/12/2026" }).success).toBe(false);
+    expect(taskSchema.safeParse({ title: "Call volunteers", priority: "urgent" }).success).toBe(false);
   });
 });

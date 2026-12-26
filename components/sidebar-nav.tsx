@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
-  Banknote, CalendarDays, ClipboardCheck, Church, FileBarChart, FolderTree, LayoutDashboard,
+  Banknote, CalendarDays, ClipboardCheck, ClipboardList, Church, FileBarChart, FolderTree, LayoutDashboard,
   Settings, ShieldCheck, UserRound, UserRoundCheck, Users, UsersRound,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -20,6 +20,7 @@ const ICONS = {
   giving: Banknote,
   visitors: UserRoundCheck,
   followups: UserRound,
+  tasks: ClipboardList,
   reports: FileBarChart,
   team: UsersRound,
   audit: ShieldCheck,

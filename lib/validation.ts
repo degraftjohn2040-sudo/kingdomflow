@@ -170,6 +170,15 @@ export const followupSchema = z.object({
   due_date: z.union([z.string().date(), z.literal("")]).optional(),
 });
 
+export const taskSchema = z.object({
+  title: trimmed(140).min(2, "Give the task a title"),
+  description: optionalText(800),
+  assigned_to: z.union([z.string().uuid(), z.literal("")]).optional(),
+  branch_id: z.union([z.string().uuid(), z.literal("")]).optional(),
+  priority: z.enum(["low", "medium", "high"]).default("medium"),
+  due_date: z.union([z.string().date(), z.literal("")]).optional(),
+});
+
 export type FieldErrors = Record<string, string>;
 
 export function zodFieldErrors(error: z.ZodError): FieldErrors {
